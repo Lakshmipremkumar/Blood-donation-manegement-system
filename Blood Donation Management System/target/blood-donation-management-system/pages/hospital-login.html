@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Login</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body data-page="hospital-login">
+    <main class="container py-5">
+        <div class="row justify-content-center align-items-center min-vh-100">
+            <div class="col-lg-5">
+                <div class="auth-card">
+                    <div class="hero-badge mb-3"><i class="bi bi-hospital"></i> Hospital Portal</div>
+                    <h1 class="section-title fw-bold mb-2">Hospital Login</h1>
+                    <p class="text-secondary mb-4">Raise blood requests and review request history from the dashboard.</p>
+                    <div id="pageAlert"></div>
+                    <form id="hospitalLoginForm" data-endpoint="auth">
+                        <input type="hidden" name="action" value="hospitalLogin">
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" name="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Password</label>
+                            <input type="password" name="password" class="form-control" required>
+                        </div>
+                        <button class="btn btn-primary w-100" type="submit">Login</button>
+                    </form>
+                    <div class="mt-4 d-flex justify-content-between flex-wrap gap-2">
+                        <a href="hospital-register.html">New hospital registration</a>
+                        <span class="footer-note">Default sample: citycare@example.com / Hospital@123</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>
